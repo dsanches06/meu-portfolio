@@ -15,10 +15,11 @@ export default function AboutPage() {
           <span className="feature-page-eyebrow">Sobre mim</span>
           <h1 id="about-page-heading">Apaixonado por criar boas soluções</h1>
           <p className="feature-page-description">
-            Sou programador frontend júnior, com interesse em tecnologia e
-            vontade de criar soluções digitais inovadoras e úteis. Gosto de
-            aprender novas ferramentas, desenvolver as minhas competências e
-            transformar ideias em projetos reais.
+            Sou programador frontend júnior e fiz uma transição profissional
+            para o desenvolvimento web através do Programa UPskill de Frontend
+            JavaScript, na Faculdade de Ciências da Universidade de Lisboa.
+            Foram 1.635 horas de formação, incluindo 480 horas de Formação em
+            Contexto de Trabalho na Inetum Tech Portugal.
           </p>
 
           <div className="about-page-highlights">

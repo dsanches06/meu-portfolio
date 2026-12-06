@@ -1,6 +1,4 @@
 import {
-  ArrowRight,
-  Award,
   BriefcaseBusiness,
   Code2,
   Download,
@@ -205,23 +203,6 @@ export default function JourneyPage() {
         )}
       </ol>
 
-      <aside className="journey-summary">
-        <span className="journey-summary-icon">
-          <Award size={34} aria-hidden="true" />
-        </span>
-        <div className="journey-summary-copy">
-          <span className="journey-category">Próximo capítulo</span>
-          <h2>Uma transição construída passo a passo.</h2>
-          <p>
-            Da experiência em restauração à formação em desenvolvimento web e
-            ao estágio em tecnologia.
-          </p>
-        </div>
-        <a className="button button-primary" href="#contact">
-          Vamos conversar
-          <ArrowRight size={16} aria-hidden="true" />
-        </a>
-      </aside>
     </section>
   )
 }
