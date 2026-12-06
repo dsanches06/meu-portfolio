@@ -1,5 +1,6 @@
 import { BrowserRouter, Route, Routes } from 'react-router'
 import { ThemeProvider } from './context/ThemeProvider'
+import ScrollToTop from './components/ui/ScrollToTop'
 import MainLayout from './pages/MainLayout'
 import AboutPage from './pages/AboutPage'
 import HomePage from './pages/HomePage'
@@ -9,6 +10,7 @@ function App() {
   return (
     <ThemeProvider>
       <BrowserRouter>
+        <ScrollToTop />
         <Routes>
           <Route element={<MainLayout />}>
             <Route index element={<HomePage />} />
