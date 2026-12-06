@@ -1,15 +1,8 @@
 import { ArrowUpRight } from 'lucide-react'
 import { Link, NavLink } from 'react-router'
 import logo from '../../assets/logo.png'
+import navigationItems from './navigationItems'
 import ThemeToggle from './ThemeToggle'
-
-const navigationItems = [
-  { type: 'route', to: '/inicio', label: 'Início' },
-  { type: 'route', to: '/sobre', label: 'Sobre' },
-  { type: 'route', to: '/percurso', label: 'Percurso' },
-  { type: 'route', to: '/projetos', label: 'Projetos' },
-  { type: 'route', to: '/competencias', label: 'Competências' },
-] as const
 
 export default function Header() {
   return (
@@ -23,16 +16,17 @@ export default function Header() {
         </Link>
 
         <nav className="primary-navigation" aria-label="Navegação principal">
-          {navigationItems.map((item) => (
+          {navigationItems.map(({ to, label, Icon }) => (
             <NavLink
               className={({ isActive }) =>
-                  `navigation-link${isActive ? ' is-active' : ''}`
+                `navigation-link${isActive ? ' is-active' : ''}`
               }
-              to={item.to}
-              end={item.to === '/inicio'}
-              key={item.label}
+              to={to}
+              end={to === '/inicio'}
+              key={label}
             >
-              {item.label}
+              <Icon size={16} aria-hidden="true" />
+              <span>{label}</span>
             </NavLink>
           ))}
         </nav>

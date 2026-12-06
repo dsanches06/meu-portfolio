@@ -147,41 +147,35 @@ a:focus-visible {
   flex: 1;
   align-items: center;
   justify-content: center;
-  gap: clamp(18px, 3.2vw, 42px);
+  gap: clamp(4px, 1.2vw, 16px);
 }
 
 .navigation-link {
-  position: relative;
-  padding-block: 9px;
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 12px;
+  border-radius: 999px;
   color: #cbd5e1;
-  font-size: 13px;
-  font-weight: 550;
-  transition: color 160ms ease;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+  transition: background-color 160ms ease, color 160ms ease;
 }
 
-.navigation-link::after {
-  position: absolute;
-  right: 50%;
-  bottom: 1px;
-  left: 50%;
-  height: 2px;
-  border-radius: 2px;
-  background: linear-gradient(90deg, var(--purple), var(--blue));
-  content: "";
-  transition: right 160ms ease, left 160ms ease;
+.navigation-link:hover {
+  background: rgb(148 163 184 / 12%);
 }
 
-.navigation-link:hover,
-.navigation-link:focus-visible,
 .navigation-link.is-active {
-  color: white;
+  background: var(--blue);
+  color: #fff;
 }
 
-.navigation-link:hover::after,
-.navigation-link:focus-visible::after,
-.navigation-link.is-active::after {
-  right: 0;
-  left: 0;
+.mobile-bottom-navigation {
+  display: none;
 }
 
 .header-contact {
@@ -1627,7 +1621,13 @@ a:focus-visible {
   }
 
   .primary-navigation {
-    gap: 18px;
+    gap: 4px;
+  }
+
+  .navigation-link {
+    gap: 5px;
+    padding-inline: 8px;
+    font-size: 11px;
   }
 
   .hero {
@@ -1699,6 +1699,10 @@ a:focus-visible {
 }
 
 @media (max-width: 640px) {
+  :root {
+    --mobile-bottom-nav-height: calc(68px + env(safe-area-inset-bottom, 0px));
+  }
+
   html {
     scroll-padding-top: 118px;
   }
@@ -1711,8 +1715,8 @@ a:focus-visible {
 
   .header-inner {
     min-height: 68px;
-    flex-wrap: wrap;
-    gap: 12px;
+    flex-wrap: nowrap;
+    gap: 8px;
     padding-block: 11px;
   }
 
@@ -1726,26 +1730,55 @@ a:focus-visible {
   }
 
   .header-contact {
-    padding: 8px 11px;
-    font-size: 11px;
+    padding: 7px 9px;
+    font-size: 10px;
   }
 
   .primary-navigation {
-    order: 1;
-    width: 100%;
-    justify-content: space-between;
-    gap: 10px;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-
-  .primary-navigation::-webkit-scrollbar {
     display: none;
   }
 
-  .navigation-link {
-    flex: 0 0 auto;
-    font-size: 11px;
+  .site-footer {
+    padding-bottom: calc(18px + var(--mobile-bottom-nav-height));
+  }
+
+  .mobile-bottom-navigation {
+    position: fixed;
+    z-index: 20;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    height: var(--mobile-bottom-nav-height);
+    align-items: stretch;
+    justify-content: space-around;
+    gap: 3px;
+    padding: 7px 8px env(safe-area-inset-bottom, 0px);
+    border-top: 1px solid rgb(148 163 184 / 18%);
+    border-radius: 18px 18px 0 0;
+    background: rgb(8 15 26 / 95%);
+    box-shadow: 0 -6px 22px rgb(0 0 0 / 22%);
+    backdrop-filter: blur(14px);
+  }
+
+  .mobile-bottom-navigation-link {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    border-radius: 13px;
+    color: #94a3b8;
+    font-size: 9px;
+    font-weight: 550;
+    white-space: nowrap;
+  }
+
+  .mobile-bottom-navigation-link.is-active {
+    background: rgb(59 130 246 / 20%);
+    color: #60a5fa;
   }
 
   .hero {
@@ -2018,6 +2051,25 @@ a:focus-visible {
 :root[data-theme='light'] .navigation-link:hover,
 :root[data-theme='light'] .navigation-link:focus-visible,
 :root[data-theme='light'] .navigation-link.is-active {
+  color: #1d4ed8;
+}
+
+:root[data-theme='light'] .navigation-link.is-active {
+  color: #fff;
+}
+
+:root[data-theme='light'] .mobile-bottom-navigation {
+  border-color: #dce4f0;
+  background: rgb(255 255 255 / 95%);
+  box-shadow: 0 -6px 22px rgb(15 23 42 / 10%);
+}
+
+:root[data-theme='light'] .mobile-bottom-navigation-link {
+  color: #64748b;
+}
+
+:root[data-theme='light'] .mobile-bottom-navigation-link.is-active {
+  background: #e4efff;
   color: #1d4ed8;
 }
 
