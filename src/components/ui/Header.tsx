@@ -1,4 +1,3 @@
-import { ArrowUpRight } from 'lucide-react'
 import { Link, NavLink } from 'react-router'
 import logo from '../../assets/logo.png'
 import navigationItems from './navigationItems'
@@ -33,9 +32,6 @@ export default function Header() {
 
         <div className="header-actions">
           <ThemeToggle />
-          <a className="header-contact" href="#contact">
-            Contacto <ArrowUpRight size={15} aria-hidden="true" />
-          </a>
         </div>
       </div>
     </header>

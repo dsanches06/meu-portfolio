@@ -2,7 +2,6 @@ import {
   ArrowRight,
   Code2,
   MapPin,
-  Sparkles,
 } from 'lucide-react'
 import { Link } from 'react-router'
 import profilePhoto from '../assets/foto.png'
@@ -94,16 +93,6 @@ export default function HomePage() {
             Desenvolvo experiências digitais modernas, responsivas e fáceis de
             usar, com atenção ao detalhe e ao código bem construído.
           </p>
-          <div className="hero-actions">
-            <a className="button button-primary" href="#projects">
-              <Sparkles size={17} aria-hidden="true" />
-              Ver projetos
-              <ArrowRight size={16} aria-hidden="true" />
-            </a>
-            <a className="button button-outline" href="#contact">
-              Vamos conversar
-            </a>
-          </div>
         </div>
 
         <div className="hero-art">
