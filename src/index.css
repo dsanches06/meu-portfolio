@@ -1179,191 +1179,6 @@ a:focus-visible {
   color: #67e8f9;
 }
 
-.skeleton {
-  display: block;
-  overflow: hidden;
-  border-radius: 8px;
-  background: linear-gradient(90deg, #182438 20%, #26364f 38%, #182438 60%);
-  background-size: 220% 100%;
-  animation: skeleton-shimmer 1.5s ease-in-out infinite;
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  clip-path: inset(50%);
-}
-
-.hero-skeleton {
-  min-height: 435px;
-}
-
-.skeleton-pill {
-  width: 205px;
-  height: 28px;
-  border-radius: 999px;
-}
-
-.skeleton-heading {
-  width: min(100%, 430px);
-  height: 39px;
-  margin-top: 19px;
-}
-
-.skeleton-heading-short {
-  width: min(80%, 350px);
-  margin-top: 9px;
-}
-
-.skeleton-paragraph {
-  width: min(100%, 410px);
-  height: 42px;
-  margin-top: 17px;
-}
-
-.skeleton-paragraph-short {
-  width: 80%;
-  height: 13px;
-  margin-top: 8px;
-}
-
-.skeleton-actions {
-  display: flex;
-  gap: 12px;
-  margin-top: 23px;
-}
-
-.skeleton-button {
-  width: 135px;
-  height: 43px;
-  border-radius: 999px;
-}
-
-.skeleton-button-secondary {
-  width: 145px;
-}
-
-.skeleton-visual {
-  width: min(100%, 400px);
-  height: 245px;
-  justify-self: center;
-  border-radius: 15px;
-}
-
-.about-skills-skeleton {
-  min-height: 270px;
-}
-
-.skeleton-profile {
-  width: 100%;
-  height: 205px;
-}
-
-.skeleton-about-copy .skeleton-subheading,
-.skeleton-skill-list .skeleton-subheading {
-  width: 65%;
-  height: 24px;
-  margin-bottom: 15px;
-}
-
-.skeleton-about-copy .skeleton-paragraph {
-  width: 100%;
-  height: 12px;
-  margin: 8px 0;
-}
-
-.skeleton-about-copy .skeleton-meta {
-  width: 65%;
-  height: 12px;
-  margin-top: 17px;
-}
-
-.skeleton-skill-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
-}
-
-.skeleton-skill {
-  height: 38px;
-  border-radius: 9px;
-}
-
-.projects-skeleton {
-  min-height: 290px;
-}
-
-.section-heading .skeleton-subheading {
-  width: 145px;
-  height: 26px;
-}
-
-.skeleton-eyebrow {
-  width: 110px;
-  height: 10px;
-  margin-bottom: 5px;
-}
-
-.skeleton-link {
-  width: 125px;
-  height: 16px;
-}
-
-.skeleton-project-card {
-  overflow: hidden;
-  border: 1px solid rgb(148 163 184 / 13%);
-  border-radius: 13px;
-  background: var(--surface);
-}
-
-.skeleton-project-image {
-  height: 130px;
-  border-radius: 0;
-}
-
-.skeleton-project-info {
-  padding: 13px 15px 15px;
-}
-
-.skeleton-project-type {
-  width: 45%;
-  height: 10px;
-}
-
-.skeleton-project-title,
-.skeleton-project-description,
-.skeleton-project-tags {
-  margin: 0;
-}
-
-.skeleton-project-title {
-  width: 55%;
-  height: 16px;
-  margin-top: 6px;
-}
-
-.skeleton-project-description {
-  width: 75%;
-  height: 34px;
-  margin-top: 5px;
-}
-
-.skeleton-project-tags {
-  width: 45%;
-  height: 17px;
-  margin-top: 12px;
-}
-
-@keyframes skeleton-shimmer {
-  to {
-    background-position-x: -220%;
-  }
-}
-
 @media (max-width: 900px) {
   .main-content,
   .site-footer,
@@ -1432,11 +1247,6 @@ a:focus-visible {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .about-skills-skeleton .skeleton-skill-list {
-    grid-column: 1 / -1;
-    padding-top: 22px;
-    border-top: 1px solid rgb(148 163 184 / 20%);
-  }
 }
 
 @media (max-width: 640px) {
@@ -1613,36 +1423,6 @@ a:focus-visible {
     font-size: 16px;
   }
 
-  .hero-skeleton {
-    min-height: auto;
-    padding-block: 42px 28px;
-  }
-
-  .hero-skeleton .hero-copy {
-    width: 100%;
-  }
-
-  .skeleton-heading {
-    height: 34px;
-  }
-
-  .skeleton-visual {
-    width: 84%;
-    height: 220px;
-    margin-top: 22px;
-  }
-
-  .about-skills-skeleton {
-    min-height: 0;
-  }
-
-  .skeleton-profile {
-    height: 170px;
-  }
-
-  .projects-skeleton {
-    min-height: 0;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1756,11 +1536,6 @@ a:focus-visible {
   border-color: #a78bfa;
   background: #f1eafe;
   color: #5b21b6;
-}
-
-:root[data-theme='light'] .skeleton {
-  background: linear-gradient(90deg, #e2e8f0 20%, #f8fafc 38%, #e2e8f0 60%);
-  background-size: 220% 100%;
 }
 
 @media (max-width: 900px) {

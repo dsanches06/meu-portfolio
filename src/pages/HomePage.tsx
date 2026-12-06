@@ -7,13 +7,8 @@ import {
 } from 'lucide-react'
 import { Link } from 'react-router'
 import profilePhoto from '../assets/foto.png'
-import HomeSkeleton from '../components/home/HomeSkeleton'
 import HeroSlideshow from '../components/home/HeroSlideshow'
 import { skills } from '../data/skills'
-
-type HomePageProps = {
-  isLoading?: boolean
-}
 
 const projects = [
   {
@@ -42,11 +37,7 @@ const projects = [
   },
 ]
 
-export default function HomePage({ isLoading = false }: HomePageProps) {
-  if (isLoading) {
-    return <HomeSkeleton />
-  }
-
+export default function HomePage() {
   return (
     <div className="home-page">
       <section
