@@ -4,6 +4,7 @@ import ScrollToTop from './components/ui/ScrollToTop'
 import MainLayout from './pages/MainLayout'
 import AboutPage from './pages/AboutPage'
 import HomePage from './pages/HomePage'
+import ProjectsPage from './pages/ProjectsPage'
 import SkillsPage from './pages/SkillsPage'
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
           <Route element={<MainLayout />}>
             <Route index element={<HomePage />} />
             <Route path="sobre" element={<AboutPage />} />
+            <Route path="projetos" element={<ProjectsPage />} />
             <Route path="competencias" element={<SkillsPage />} />
           </Route>
         </Routes>

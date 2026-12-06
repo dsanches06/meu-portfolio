@@ -190,9 +190,9 @@ export default function HomePage() {
             <span className="eyebrow">Trabalho selecionado</span>
             <h2>Projetos</h2>
           </div>
-          <a className="text-link" href="#contact">
+          <Link className="text-link" to="/projetos">
             Explorar projetos <ArrowRight size={16} aria-hidden="true" />
-          </a>
+          </Link>
         </div>
 
         <div className="projects-grid">
