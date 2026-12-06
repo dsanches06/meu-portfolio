@@ -6,6 +6,7 @@ import ThemeToggle from './ThemeToggle'
 const navigationItems = [
   { type: 'route', to: '/inicio', label: 'Início' },
   { type: 'route', to: '/sobre', label: 'Sobre' },
+  { type: 'route', to: '/percurso', label: 'Percurso' },
   { type: 'route', to: '/projetos', label: 'Projetos' },
   { type: 'route', to: '/competencias', label: 'Competências' },
 ] as const

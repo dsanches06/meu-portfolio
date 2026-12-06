@@ -38,6 +38,7 @@ O Tailwind CSS está integrado através do plugin oficial do Vite (`@tailwindcss
 
 - `src/pages/MainLayout.tsx`: estrutura partilhada da página, com cabeçalho, conteúdo e rodapé.
 - `src/pages/AboutPage.tsx`: página Sobre, acessível pela rota `/sobre`, com ligação para descarregar o currículo.
+- `src/pages/JourneyPage.tsx`: percurso académico e profissional na rota `/percurso`.
 - `src/pages/SkillsPage.tsx`: página completa de competências na rota `/competencias`.
 - `src/components/ui/`: elementos reutilizáveis, incluindo navegação, alternador de tema e placeholders.
 - `src/pages/HomePage.tsx`: página inicial do portefólio.
