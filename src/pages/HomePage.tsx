@@ -10,8 +10,9 @@ import {
   Sparkles,
   Zap,
 } from 'lucide-react'
-import heroLaptop from '../assets/portatil-neon.png'
+import profilePhoto from '../assets/foto.png'
 import HomeSkeleton from '../components/home/HomeSkeleton'
+import HeroSlideshow from '../components/home/HeroSlideshow'
 
 type HomePageProps = {
   isLoading?: boolean
@@ -60,16 +61,74 @@ export default function HomePage({ isLoading = false }: HomePageProps) {
 
   return (
     <div className="home-page">
-      <section className="hero" id="home">
+      <section
+        className="hero relative isolate overflow-hidden border-white/[0.04] bg-[#080f1f]"
+        id="home"
+      >
+        <div className="hero-neon-background" aria-hidden="true">
+          <span className="hero-neon-grid" />
+          <span className="hero-neon-glow hero-neon-glow-blue" />
+          <span className="hero-neon-glow hero-neon-glow-purple" />
+
+          <svg
+            className="hero-wave absolute right-0 bottom-[-1px] left-1/2 h-[90%] w-1/2"
+            viewBox="0 0 1200 300"
+            preserveAspectRatio="none"
+            fill="none"
+          >
+            <defs>
+              <linearGradient id="hero-wave-blue" x1="0" y1="0" x2="1200" y2="0">
+                <stop offset="0" stopColor="#1d4ed8" stopOpacity="0.18" />
+                <stop offset="0.48" stopColor="#2563eb" stopOpacity="0.72" />
+                <stop offset="0.72" stopColor="#0ea5e9" stopOpacity="0.62" />
+                <stop offset="1" stopColor="#7c3aed" stopOpacity="0.92" />
+              </linearGradient>
+              <linearGradient id="hero-wave-purple" x1="0" y1="0" x2="1200" y2="0">
+                <stop offset="0" stopColor="#2563eb" stopOpacity="0" />
+                <stop offset="0.68" stopColor="#2563eb" stopOpacity="0.58" />
+                <stop offset="1" stopColor="#d946ef" stopOpacity="0.9" />
+              </linearGradient>
+              <filter id="hero-wave-glow" x="-20%" y="-40%" width="140%" height="180%">
+                <feGaussianBlur stdDeviation="8" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <path
+              d="M0 300 C110 295 130 225 270 210 C390 198 435 258 560 205 C690 150 760 166 890 144 C1020 122 1110 48 1200 38 L1200 300 Z"
+              fill="url(#hero-wave-blue)"
+              opacity="0.9"
+            />
+            <path
+              d="M0 300 C150 300 190 260 330 248 C470 236 520 286 680 250 C835 215 925 234 1045 205 C1120 186 1165 145 1200 120 L1200 300 Z"
+              fill="url(#hero-wave-purple)"
+              opacity="0.86"
+            />
+            <path
+              d="M0 300 C110 295 130 225 270 210 C390 198 435 258 560 205 C690 150 760 166 890 144 C1020 122 1110 48 1200 38"
+              stroke="#38bdf8"
+              strokeOpacity="0.74"
+              strokeWidth="2"
+              filter="url(#hero-wave-glow)"
+            />
+            <path
+              d="M0 300 C150 300 190 260 330 248 C470 236 520 286 680 250 C835 215 925 234 1045 205 C1120 186 1165 145 1200 120"
+              stroke="#c026d3"
+              strokeOpacity="0.56"
+              strokeWidth="2"
+              filter="url(#hero-wave-glow)"
+            />
+          </svg>
+        </div>
+
         <div className="hero-copy">
-          <span className="availability">
-            <span className="availability-dot" />
-            Disponível para novas oportunidades
-          </span>
           <h1>
             Olá, sou <span className="gradient-text">Danilson Sanches</span>
             <br />
-            Programador Frontend Júnior
+            <span className="hero-role">Programador Frontend Júnior</span>
           </h1>
           <p className="hero-description">
             Desenvolvo experiências digitais modernas, responsivas e fáceis de
@@ -85,38 +144,20 @@ export default function HomePage({ isLoading = false }: HomePageProps) {
               Vamos conversar
             </a>
           </div>
-          <div className="hero-socials">
-            <a
-              href="https://github.com/dsanches06"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub <ArrowUpRight size={14} aria-hidden="true" />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/danilson-sanches/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn <ArrowUpRight size={14} aria-hidden="true" />
-            </a>
-          </div>
         </div>
 
-        <div className="hero-art" aria-hidden="true">
-          <img
-            className="hero-laptop"
-            src={heroLaptop}
-            alt=""
-            width="1536"
-            height="1024"
-          />
+        <div className="hero-art">
+          <HeroSlideshow />
         </div>
       </section>
 
       <section className="about-skills" id="about">
-        <div className="profile-card" aria-label="Perfil de Danilson Sanches">
-          <div className="profile-monogram">DS</div>
+        <div className="profile-card">
+          <img
+            className="profile-photo"
+            src={profilePhoto}
+            alt="Danilson Sanches"
+          />
           <span className="profile-caption">Programador Frontend Júnior</span>
         </div>
 
