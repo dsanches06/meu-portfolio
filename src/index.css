@@ -604,6 +604,10 @@ a:focus-visible {
 }
 
 .skills-panel h2 {
+  margin-bottom: 0;
+}
+
+.skills-panel-heading {
   margin-bottom: 14px;
 }
 

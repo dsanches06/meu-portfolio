@@ -5,6 +5,7 @@ import {
   MapPin,
   Sparkles,
 } from 'lucide-react'
+import { Link } from 'react-router'
 import profilePhoto from '../assets/foto.png'
 import HomeSkeleton from '../components/home/HomeSkeleton'
 import HeroSlideshow from '../components/home/HeroSlideshow'
@@ -164,8 +165,16 @@ export default function HomePage({ isLoading = false }: HomePageProps) {
         </div>
 
         <div className="skills-panel" id="skills">
-          <span className="eyebrow">Tecnologias</span>
-          <h2>Competências</h2>
+          <div className="section-heading skills-panel-heading">
+            <div>
+              <span className="eyebrow">Tecnologias</span>
+              <h2>Competências</h2>
+            </div>
+            <Link className="text-link" to="/competencias">
+              Ver todas as competências
+              <ArrowRight size={14} aria-hidden="true" />
+            </Link>
+          </div>
           <div className="skill-grid">
             {skills.slice(0, 6).map(({ name, icons, mark, color }) => (
               <div className="skill-item" key={name}>
