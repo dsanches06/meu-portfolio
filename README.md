@@ -1,51 +1,63 @@
-# Portefólio | Danilson Sanches
+# Portfólio | Danilson Sanches
 
-Portefólio pessoal desenvolvido com React, TypeScript, Vite e Tailwind CSS 4.
+Portfólio web pessoal de Danilson Sanches, criado para apresentar a sua formação, o percurso académico e profissional, as competências técnicas e os projetos de desenvolvimento frontend. Inclui uma página inicial com apresentação e projetos em destaque, páginas dedicadas a Sobre, Percurso, Projetos e Competências, e acesso ao currículo em PDF. A interface adapta-se a desktop e mobile, com navegação própria para cada formato e alternador de tema. O conteúdo é servido por uma aplicação frontend estática, sem dependência de uma API própria.
 
-## Requisitos
+O projeto utiliza React 19, TypeScript, React Router, Vite e Tailwind CSS 4.
 
-- Node.js e npm
+**[Ver código-fonte](https://github.com/dsanches06/meu-portfolio)**
 
-## Desenvolvimento
+## Capturas de ecrã
+
+### Desktop
+
+| Início | Percurso |
+|---|---|
+| ![Página inicial do portefólio](./public/screenshots/inicio.jpg) | ![Percurso académico e profissional](./public/screenshots/percurso.jpg) |
+
+### Mobile
+
+| Sobre | Competências |
+|---|---|
+| <img src="./public/screenshots/sobre-mobile.jpg" alt="Página Sobre em mobile" width="300"> | <img src="./public/screenshots/competencias-mobile.jpg" alt="Página de competências em mobile" width="300"> |
+
+## Funcionalidades
+
+- Página inicial com apresentação pessoal e projetos em destaque.
+- Páginas dedicadas à formação, ao percurso académico e profissional e às competências técnicas.
+- Catálogo de projetos com cartões de tecnologias e paginação.
+- Navegação responsiva: menu com ícones em desktop e barra inferior em mobile.
+- Alternador entre tema claro e escuro.
+- Acesso ao currículo em PDF e contacto através do LinkedIn.
+- Conteúdo local, sem dependência de uma API própria.
+
+## Tecnologias
+
+- **React 19**, **TypeScript** e **React Router**
+- **Vite** para desenvolvimento e build
+- **Tailwind CSS 4** para estilos
+- **Lucide React** para ícones
+
+## Executar localmente
+
+É necessário ter Node.js e npm instalados.
 
 ```bash
 npm ci
 npm run dev
 ```
 
-## Verificações e build
+O Vite disponibiliza a aplicação, por predefinição, em `http://localhost:5173`.
 
-```bash
-npm run lint
-npm run build
-npm run preview
-```
+### Comandos disponíveis
 
-## Publicação na Vercel
+| Comando | Descrição |
+| --- | --- |
+| `npm run dev` | Inicia o servidor de desenvolvimento |
+| `npm run build` | Verifica os tipos TypeScript e cria a versão de produção |
+| `npm run lint` | Analisa o código com Oxlint |
+| `npm run preview` | Pré-visualiza a versão de produção |
 
-Este projeto é uma aplicação frontend estática e não precisa de uma API para o deploy. Para ligar as publicações ao GitHub:
+## Contacto
 
-1. Na Vercel, importe o repositório `dsanches06/meu-portfolio`.
-2. Use a pasta raiz do repositório como **Root Directory**.
-3. Configure **Build Command** como `npm run build` e **Output Directory** como `dist`.
-4. Conclua a importação. A Vercel pode então criar um deploy por cada push ao repositório.
-
-O `vercel.json` encaminha os pedidos das rotas da aplicação para `index.html`, permitindo que o React Router funcione também ao abrir ou atualizar diretamente uma rota.
-
-O Tailwind CSS está integrado através do plugin oficial do Vite (`@tailwindcss/vite`) e da importação `@import "tailwindcss";` em `src/index.css`. No Tailwind CSS 4, não é necessário criar `tailwind.config.js` para começar a usar as classes utilitárias.
-
-## Estrutura da interface
-
-- `src/pages/MainLayout.tsx`: estrutura partilhada da página, com cabeçalho, conteúdo e rodapé.
-- `src/pages/AboutPage.tsx`: página Sobre, acessível pela rota `/sobre`, com ligação para descarregar o currículo.
-- `src/pages/JourneyPage.tsx`: percurso académico e profissional na rota `/percurso`.
-- `src/pages/SkillsPage.tsx`: página completa de competências na rota `/competencias`.
-- `src/components/ui/`: elementos reutilizáveis, incluindo navegação, alternador de tema e placeholders.
-- `src/pages/HomePage.tsx`: página inicial do portefólio.
-- `src/components/home/HomeSkeleton.tsx`: placeholders com dimensões próximas das secções reais para reduzir saltos de layout durante carregamentos.
-
-`HomePage` recebe a propriedade `isLoading`; ao integrar uma API, apresenta o skeleton enquanto os dados estiverem a carregar.
-
-## Publicação no GitHub
-
-O `.gitignore` exclui dependências instaladas, builds, ficheiros locais e variáveis de ambiente. Não publiques segredos; se adicionares variáveis, mantém os valores reais em ficheiros `.env` locais e partilha apenas nomes de variáveis num `.env.example`.
+- [GitHub](https://github.com/dsanches06)
+- [LinkedIn](https://www.linkedin.com/in/danilson-sanches/)

@@ -761,6 +761,13 @@ a:focus-visible {
   line-height: 1.08;
 }
 
+@media (min-width: 901px) {
+  .skills-page .feature-page-hero h1 {
+    font-size: clamp(32px, 3.2vw, 42px);
+    white-space: nowrap;
+  }
+}
+
 .feature-page-description {
   max-width: 510px;
   margin: 0 0 24px;
@@ -770,6 +777,10 @@ a:focus-visible {
 }
 
 .about-page {
+  padding-bottom: 32px;
+}
+
+.skills-page {
   padding-bottom: 32px;
 }
 
@@ -1378,8 +1389,10 @@ a:focus-visible {
 .projects-page-heading h1 {
   margin: 0;
   color: var(--text);
-  font-size: clamp(28px, 4vw, 36px);
-  letter-spacing: -0.04em;
+  font-size: clamp(34px, 4.2vw, 52px);
+  font-weight: 780;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
 }
 
 .projects-page-heading p {
