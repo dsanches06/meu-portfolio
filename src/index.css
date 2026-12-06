@@ -1194,6 +1194,58 @@ a:focus-visible {
   color: var(--cyan);
 }
 
+.projects-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.projects-page-button {
+  display: inline-flex;
+  min-width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.projects-page-button:hover:not(:disabled) {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.projects-page-button[aria-current="page"] {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+}
+
+.projects-page-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.projects-page-button:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.projects-page-ellipsis {
+  display: inline-flex;
+  min-width: 20px;
+  justify-content: center;
+  color: var(--muted);
+}
+
 .site-footer {
   width: min(100% - 48px, var(--content-width));
   margin-inline: auto;
