@@ -162,6 +162,10 @@ export default function HomePage({ isLoading = false }: HomePageProps) {
             <span><MapPin size={15} aria-hidden="true" /> Portugal</span>
             <span><Code2 size={15} aria-hidden="true" /> Frontend</span>
           </div>
+          <Link className="button button-outline about-more-link" to="/sobre">
+            Saber mais
+            <ArrowRight size={14} aria-hidden="true" />
+          </Link>
         </div>
 
         <div className="skills-panel" id="skills">
