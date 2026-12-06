@@ -40,10 +40,11 @@ export const projects: Project[] = [
   {
     title: 'ClickUp Bot',
     description:
-      'Assistente de produtividade feito em React, com inteligência artificial para apoiar a gestão de tarefas.',
-    technologies: ['React', 'IA'],
+      'Assistente de produtividade feito em React e integrado com Groq para apoiar a gestão de tarefas.',
+    technologies: ['React', 'JavaScript', 'Node.js', 'Groq API', 'MySQL'],
     image: clickupBotImage,
     liveUrl: 'https://clickup-bot.vercel.app/dashboard',
+    githubUrl: 'https://github.com/dsanches06/M7_Projeto_GEN_IA',
   },
   {
     title: 'Expense Tracker',

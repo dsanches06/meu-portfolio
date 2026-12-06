@@ -4,7 +4,7 @@ import logo from '../../assets/logo.png'
 import ThemeToggle from './ThemeToggle'
 
 const navigationItems = [
-  { type: 'anchor', href: '/#home', label: 'Início' },
+  { type: 'route', to: '/inicio', label: 'Início' },
   { type: 'route', to: '/sobre', label: 'Sobre' },
   { type: 'route', to: '/projetos', label: 'Projetos' },
   { type: 'route', to: '/competencias', label: 'Competências' },
@@ -14,7 +14,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <Link className="brand" to="/" aria-label="Danilson Sanches, início">
+        <Link className="brand" to="/inicio" aria-label="Danilson Sanches, início">
           <img className="brand-logo" src={logo} alt="" width="90" height="90" />
           <span className="brand-name">
             Danilson <span>Sanches</span>
@@ -22,23 +22,18 @@ export default function Header() {
         </Link>
 
         <nav className="primary-navigation" aria-label="Navegação principal">
-          {navigationItems.map((item) =>
-            item.type === 'route' ? (
-              <NavLink
-                className={({ isActive }) =>
+          {navigationItems.map((item) => (
+            <NavLink
+              className={({ isActive }) =>
                   `navigation-link${isActive ? ' is-active' : ''}`
-                }
-                to={item.to}
-                key={item.label}
-              >
-                {item.label}
-              </NavLink>
-            ) : (
-              <a className="navigation-link" href={item.href} key={item.label}>
-                {item.label}
-              </a>
-            ),
-          )}
+              }
+              to={item.to}
+              end={item.to === '/inicio'}
+              key={item.label}
+            >
+              {item.label}
+            </NavLink>
+          ))}
         </nav>
 
         <div className="header-actions">

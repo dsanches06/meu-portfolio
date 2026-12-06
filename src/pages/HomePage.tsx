@@ -1,6 +1,5 @@
 import {
   ArrowRight,
-  ArrowUpRight,
   Code2,
   MapPin,
   Sparkles,
@@ -8,34 +7,16 @@ import {
 import { Link } from 'react-router'
 import profilePhoto from '../assets/foto.png'
 import HeroSlideshow from '../components/home/HeroSlideshow'
+import ProjectCard from '../components/ui/ProjectCard'
+import { projects } from '../data/projects'
 import { skills } from '../data/skills'
 
-const projects = [
-  {
-    number: '01',
-    type: 'Projeto em destaque',
-    title: 'O teu próximo projeto',
-    description: 'Apresenta aqui um projeto de que te orgulhes.',
-    theme: 'project-art-blue',
-    tags: ['React', 'TypeScript'],
-  },
-  {
-    number: '02',
-    type: 'Aplicação web',
-    title: 'Uma ideia em construção',
-    description: 'Explica brevemente o problema que a aplicação resolve.',
-    theme: 'project-art-purple',
-    tags: ['Vite', 'Tailwind'],
-  },
-  {
-    number: '03',
-    type: 'Interface digital',
-    title: 'Um projeto por descobrir',
-    description: 'Adiciona uma descrição e uma ligação para o repositório.',
-    theme: 'project-art-cyan',
-    tags: ['UI/UX', 'Frontend'],
-  },
-]
+const featuredProjects = projects.filter(
+  ({ title }) =>
+    title === 'TravelWorld' ||
+    title === 'SmartBistro AI' ||
+    title === 'Interface Netflix',
+)
 
 export default function HomePage() {
   return (
@@ -196,27 +177,8 @@ export default function HomePage() {
         </div>
 
         <div className="projects-grid">
-          {projects.map((project) => (
-            <article className="project-card" key={project.number}>
-              <div className={`project-art ${project.theme}`}>
-                <span className="project-number">{project.number}</span>
-                <div className="project-art-window">
-                  <span /><span /><span />
-                  <div className="project-art-lines">
-                    <i /><i /><i /><i />
-                  </div>
-                </div>
-                <ArrowUpRight className="project-arrow" size={20} aria-hidden="true" />
-              </div>
-              <div className="project-info">
-                <span className="project-type">{project.type}</span>
-                <h3>{project.title}</h3>
-                <p>{project.description}</p>
-                <div className="project-tags">
-                  {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
-                </div>
-              </div>
-            </article>
+          {featuredProjects.map((project) => (
+            <ProjectCard key={project.title} project={project} />
           ))}
         </div>
       </section>

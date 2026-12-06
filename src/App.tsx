@@ -15,6 +15,7 @@ function App() {
         <Routes>
           <Route element={<MainLayout />}>
             <Route index element={<HomePage />} />
+            <Route path="inicio" element={<HomePage />} />
             <Route path="sobre" element={<AboutPage />} />
             <Route path="projetos" element={<ProjectsPage />} />
             <Route path="competencias" element={<SkillsPage />} />
