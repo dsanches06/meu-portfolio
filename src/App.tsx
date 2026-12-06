@@ -1,5 +1,20 @@
+import { BrowserRouter, Route, Routes } from 'react-router'
+import { ThemeProvider } from './context/ThemeProvider'
+import MainLayout from './pages/MainLayout'
+import HomePage from './pages/HomePage'
+
 function App() {
-  return <h1>Welcome to My Portfolio</h1>;
+  return (
+    <ThemeProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route element={<MainLayout />}>
+            <Route index element={<HomePage />} />
+          </Route>
+        </Routes>
+      </BrowserRouter>
+    </ThemeProvider>
+  )
 }
 
-export default App;
+export default App
