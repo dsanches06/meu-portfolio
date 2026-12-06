@@ -8,24 +8,11 @@ import {
 import profilePhoto from '../assets/foto.png'
 import HomeSkeleton from '../components/home/HomeSkeleton'
 import HeroSlideshow from '../components/home/HeroSlideshow'
+import { skills } from '../data/skills'
 
 type HomePageProps = {
   isLoading?: boolean
 }
-
-const skills = [
-  { name: 'React', icons: ['fab fa-react'], mark: null, color: 'react' },
-  { name: 'TypeScript', icons: [], mark: 'TS', color: 'typescript' },
-  { name: 'JavaScript', icons: ['fab fa-js'], mark: null, color: 'javascript' },
-  { name: 'Tailwind CSS', icons: ['fas fa-wind'], mark: null, color: 'tailwind' },
-  {
-    name: 'HTML & CSS',
-    icons: ['fab fa-html5', 'fab fa-css3-alt'],
-    mark: null,
-    color: 'html-css',
-  },
-  { name: 'Git & GitHub', icons: ['fab fa-github'], mark: null, color: 'github' },
-]
 
 const projects = [
   {
@@ -180,7 +167,7 @@ export default function HomePage({ isLoading = false }: HomePageProps) {
           <span className="eyebrow">Tecnologias</span>
           <h2>Competências</h2>
           <div className="skill-grid">
-            {skills.map(({ name, icons, mark, color }) => (
+            {skills.slice(0, 6).map(({ name, icons, mark, color }) => (
               <div className="skill-item" key={name}>
                 <span className={`skill-icon skill-icon--${color}`} aria-hidden="true">
                   {mark ??

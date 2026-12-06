@@ -1,31 +1,44 @@
 import { ArrowUpRight } from 'lucide-react'
+import { Link, NavLink } from 'react-router'
 import logo from '../../assets/logo.png'
 import ThemeToggle from './ThemeToggle'
 
 const navigationItems = [
-  { href: '#home', label: 'Início' },
-  { href: '#about', label: 'Sobre' },
-  { href: '#projects', label: 'Projetos' },
-  { href: '#skills', label: 'Competências' },
-]
+  { type: 'anchor', href: '/#home', label: 'Início' },
+  { type: 'anchor', href: '/#about', label: 'Sobre' },
+  { type: 'anchor', href: '/#projects', label: 'Projetos' },
+  { type: 'route', to: '/competencias', label: 'Competências' },
+] as const
 
 export default function Header() {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <a className="brand" href="#home" aria-label="Danilson Sanches, início">
+        <Link className="brand" to="/" aria-label="Danilson Sanches, início">
           <img className="brand-logo" src={logo} alt="" width="90" height="90" />
           <span className="brand-name">
             Danilson <span>Sanches</span>
           </span>
-        </a>
+        </Link>
 
         <nav className="primary-navigation" aria-label="Navegação principal">
-          {navigationItems.map(({ href, label }) => (
-            <a className="navigation-link" href={href} key={href}>
-              {label}
-            </a>
-          ))}
+          {navigationItems.map((item) =>
+            item.type === 'route' ? (
+              <NavLink
+                className={({ isActive }) =>
+                  `navigation-link${isActive ? ' is-active' : ''}`
+                }
+                to={item.to}
+                key={item.label}
+              >
+                {item.label}
+              </NavLink>
+            ) : (
+              <a className="navigation-link" href={item.href} key={item.label}>
+                {item.label}
+              </a>
+            ),
+          )}
         </nav>
 
         <div className="header-actions">

@@ -2,6 +2,7 @@ import { BrowserRouter, Route, Routes } from 'react-router'
 import { ThemeProvider } from './context/ThemeProvider'
 import MainLayout from './pages/MainLayout'
 import HomePage from './pages/HomePage'
+import SkillsPage from './pages/SkillsPage'
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
         <Routes>
           <Route element={<MainLayout />}>
             <Route index element={<HomePage />} />
+            <Route path="competencias" element={<SkillsPage />} />
           </Route>
         </Routes>
       </BrowserRouter>
