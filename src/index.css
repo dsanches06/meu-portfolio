@@ -2002,25 +2002,62 @@ a:focus-visible {
 
 :root[data-theme='light'] {
   color-scheme: light;
-  color: #0f172a;
-  background: #f4f7fc;
-  --background: #f4f7fc;
-  --surface: #ffffff;
-  --surface-raised: #eef2ff;
-  --border: #dce4f0;
-  --text: #0f172a;
+  color: #172033;
+  background: #e9edf4;
+  --background: #e9edf4;
+  --surface: #f3f6fa;
+  --surface-raised: #e5eaf2;
+  --border: #cbd5e1;
+  --text: #172033;
   --muted: #475569;
 }
 
 :root[data-theme='light'] body {
   background:
-    radial-gradient(ellipse at 82% 17%, rgb(59 130 246 / 10%), transparent 31rem),
+    radial-gradient(ellipse at 82% 17%, rgb(59 130 246 / 6%), transparent 31rem),
     var(--background);
 }
 
 :root[data-theme='light'] .site-header {
-  border-bottom-color: rgb(15 23 42 / 10%);
-  background: rgb(244 247 252 / 90%);
+  border-bottom-color: rgb(15 23 42 / 9%);
+  background: rgb(233 237 244 / 94%);
+}
+
+:root[data-theme='light'] .hero,
+:root[data-theme='light'] .feature-page-hero {
+  background:
+    radial-gradient(ellipse at 78% 58%, rgb(59 130 246 / 10%), transparent 38%),
+    linear-gradient(135deg, #f5f7fb 0%, #e9edf4 58%, #e2eaf5 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 70%),
+    0 18px 48px rgb(15 23 42 / 8%);
+}
+
+:root[data-theme='light'] .feature-page-hero {
+  border-color: #cbd5e1;
+}
+
+:root[data-theme='light'] .hero h1,
+:root[data-theme='light'] .feature-page-hero h1 {
+  color: var(--text);
+}
+
+:root[data-theme='light'] .feature-page-eyebrow {
+  color: #2563eb;
+}
+
+:root[data-theme='light'] .feature-page-description {
+  color: var(--muted);
+}
+
+:root[data-theme='light'] .hero-socials a {
+  color: #475569;
+}
+
+:root[data-theme='light'] .availability {
+  border-color: #bbf7d0;
+  background: #ecfdf3;
+  color: #166534;
 }
 
 :root[data-theme='light'] .navigation-link,
@@ -2040,8 +2077,8 @@ a:focus-visible {
 }
 
 :root[data-theme='light'] .mobile-bottom-navigation {
-  border-color: #dce4f0;
-  background: rgb(255 255 255 / 95%);
+  border-color: #cbd5e1;
+  background: rgb(243 246 250 / 96%);
   box-shadow: 0 -6px 22px rgb(15 23 42 / 10%);
 }
 
@@ -2066,13 +2103,19 @@ a:focus-visible {
 }
 
 :root[data-theme='light'] .profile-card {
-  border-color: #d7e1f0;
-  background: #fff;
+  border-color: #cbd5e1;
+  background: #f3f6fa;
 }
 
 :root[data-theme='light'] .skill-item,
 :root[data-theme='light'] .project-info h3 {
-  color: #1e293b;
+  color: #172033;
+}
+
+:root[data-theme='light'] .skill-icon--github {
+  border-color: rgb(36 41 47 / 18%);
+  background: rgb(36 41 47 / 8%);
+  color: #24292f;
 }
 
 :root[data-theme='light'] .skills-panel {
@@ -2081,8 +2124,8 @@ a:focus-visible {
 
 :root[data-theme='light'] .skill-item,
 :root[data-theme='light'] .project-card {
-  border-color: #dce4f0;
-  background: linear-gradient(145deg, #ffffff, #f7f9fd);
+  border-color: #cbd5e1;
+  background: linear-gradient(145deg, #f3f6fa, #e9eef5);
 }
 
 :root[data-theme='light'] .project-tags span {
@@ -2091,15 +2134,15 @@ a:focus-visible {
 }
 
 :root[data-theme='light'] .journey-card {
-  border-color: #d5e0f0;
+  border-color: #cbd5e1;
   background:
-    radial-gradient(ellipse at 100% 0, rgb(59 130 246 / 8%), transparent 58%),
-    linear-gradient(145deg, #ffffff, #f7f9fd);
-  box-shadow: 0 12px 28px rgb(15 23 42 / 7%);
+    radial-gradient(ellipse at 100% 0, rgb(59 130 246 / 6%), transparent 58%),
+    linear-gradient(145deg, #f3f6fa, #e9eef5);
+  box-shadow: 0 12px 28px rgb(15 23 42 / 6%);
 }
 
 :root[data-theme='light'] .journey-card-title h3 {
-  color: #1e293b;
+  color: #172033;
 }
 
 :root[data-theme='light'] .journey-organization,
@@ -2108,9 +2151,9 @@ a:focus-visible {
 }
 
 :root[data-theme='light'] .journey-date {
-  border-color: #c7d2fe;
-  background: #eef2ff;
-  color: #3730a3;
+  border-color: #bfdbfe;
+  background: #e7effb;
+  color: #1e40af;
 }
 
 :root[data-theme='light'] .journey-tags span {
@@ -2118,11 +2161,44 @@ a:focus-visible {
   color: #475569;
 }
 
-:root[data-theme='light'] .footer-cta {
-  border-color: #d3def0;
+:root[data-theme='light'] .about-page-highlight,
+:root[data-theme='light'] .journey-hero-facts {
+  color: #475569;
+}
+
+:root[data-theme='light'] .about-page-highlight svg,
+:root[data-theme='light'] .journey-hero-facts svg {
+  color: #0284c7;
+}
+
+:root[data-theme='light'] .about-photo-frame {
+  border-color: #bfdbfe;
   background:
-    radial-gradient(ellipse at 88% 110%, rgb(59 130 246 / 20%), transparent 43%),
-    linear-gradient(110deg, #e8effa, #f8faff);
+    radial-gradient(ellipse at 74% 18%, rgb(139 92 246 / 14%), transparent 48%),
+    linear-gradient(135deg, #dbeafe, #e8eaf7 58%, #e9d5ff);
+  box-shadow: 0 20px 55px rgb(37 99 235 / 10%);
+}
+
+:root[data-theme='light'] .journey-hero-badge {
+  border-color: #bfdbfe;
+  background: #e7effb;
+  color: #1e40af;
+}
+
+:root[data-theme='light'] .journey-hero-badge span {
+  background: #3b82f6;
+  box-shadow: 0 0 10px rgb(59 130 246 / 35%);
+}
+
+:root[data-theme='light'] .journey-hero-visual::after {
+  opacity: 0.5;
+}
+
+:root[data-theme='light'] .footer-cta {
+  border-color: #cbd5e1;
+  background:
+    radial-gradient(ellipse at 88% 110%, rgb(59 130 246 / 12%), transparent 43%),
+    linear-gradient(110deg, #e3e9f1, #eef2f7);
 }
 
 :root[data-theme='light'] .footer-cta p,
@@ -2139,14 +2215,14 @@ a:focus-visible {
 }
 
 :root[data-theme='light'] .theme-toggle {
-  border-color: #d4deed;
-  color: #6d28d9;
+  border-color: #cbd5e1;
+  color: #334155;
 }
 
 :root[data-theme='light'] .theme-toggle:hover {
-  border-color: #a78bfa;
-  background: #f1eafe;
-  color: #5b21b6;
+  border-color: #93c5fd;
+  background: #e7effb;
+  color: #1d4ed8;
 }
 
 @media (max-width: 900px) {
