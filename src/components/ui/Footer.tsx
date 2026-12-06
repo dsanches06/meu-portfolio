@@ -1,19 +1,6 @@
-import { ArrowUpRight, BriefcaseBusiness, Code2 } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 
 const currentYear = new Date().getFullYear()
-
-const socialLinks = [
-  {
-    href: 'https://github.com/dsanches06',
-    label: 'GitHub',
-    Icon: Code2,
-  },
-  {
-    href: 'https://www.linkedin.com/in/danilson-sanches/',
-    label: 'LinkedIn',
-    Icon: BriefcaseBusiness,
-  },
-]
 
 export default function Footer() {
   return (
@@ -36,20 +23,7 @@ export default function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>© {currentYear} Danilson Sanches</p>
-        <div className="social-links" aria-label="Redes sociais">
-          {socialLinks.map(({ href, label, Icon }) => (
-            <a
-              aria-label={label}
-              href={href}
-              key={label}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <Icon size={18} aria-hidden="true" />
-            </a>
-          ))}
-        </div>
+        <p>Portfólio Danilson Sanches © {currentYear}. Todos os direitos reservados.</p>
       </div>
     </footer>
   )
