@@ -21,6 +21,17 @@ npm run build
 npm run preview
 ```
 
+## Publicação na Vercel
+
+Este projeto é uma aplicação frontend estática e não precisa de uma API para o deploy. Para ligar as publicações ao GitHub:
+
+1. Na Vercel, importe o repositório `dsanches06/meu-portfolio`.
+2. Use a pasta raiz do repositório como **Root Directory**.
+3. Configure **Build Command** como `npm run build` e **Output Directory** como `dist`.
+4. Conclua a importação. A Vercel pode então criar um deploy por cada push ao repositório.
+
+O `vercel.json` encaminha os pedidos das rotas da aplicação para `index.html`, permitindo que o React Router funcione também ao abrir ou atualizar diretamente uma rota.
+
 O Tailwind CSS está integrado através do plugin oficial do Vite (`@tailwindcss/vite`) e da importação `@import "tailwindcss";` em `src/index.css`. No Tailwind CSS 4, não é necessário criar `tailwind.config.js` para começar a usar as classes utilitárias.
 
 ## Estrutura da interface
