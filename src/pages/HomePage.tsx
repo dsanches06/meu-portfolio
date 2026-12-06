@@ -1,14 +1,9 @@
 import {
   ArrowRight,
   ArrowUpRight,
-  Braces,
   Code2,
-  GitBranch,
-  Layers3,
   MapPin,
-  Palette,
   Sparkles,
-  Zap,
 } from 'lucide-react'
 import profilePhoto from '../assets/foto.png'
 import HomeSkeleton from '../components/home/HomeSkeleton'
@@ -19,12 +14,17 @@ type HomePageProps = {
 }
 
 const skills = [
-  { name: 'React', Icon: Layers3 },
-  { name: 'TypeScript', Icon: Braces },
-  { name: 'JavaScript', Icon: Zap },
-  { name: 'Tailwind CSS', Icon: Palette },
-  { name: 'HTML & CSS', Icon: Code2 },
-  { name: 'Git & GitHub', Icon: GitBranch },
+  { name: 'React', icons: ['fab fa-react'], mark: null, color: 'react' },
+  { name: 'TypeScript', icons: [], mark: 'TS', color: 'typescript' },
+  { name: 'JavaScript', icons: ['fab fa-js'], mark: null, color: 'javascript' },
+  { name: 'Tailwind CSS', icons: ['fas fa-wind'], mark: null, color: 'tailwind' },
+  {
+    name: 'HTML & CSS',
+    icons: ['fab fa-html5', 'fab fa-css3-alt'],
+    mark: null,
+    color: 'html-css',
+  },
+  { name: 'Git & GitHub', icons: ['fab fa-github'], mark: null, color: 'github' },
 ]
 
 const projects = [
@@ -180,9 +180,12 @@ export default function HomePage({ isLoading = false }: HomePageProps) {
           <span className="eyebrow">Tecnologias</span>
           <h2>Competências</h2>
           <div className="skill-grid">
-            {skills.map(({ name, Icon }) => (
+            {skills.map(({ name, icons, mark, color }) => (
               <div className="skill-item" key={name}>
-                <Icon size={19} aria-hidden="true" />
+                <span className={`skill-icon skill-icon--${color}`} aria-hidden="true">
+                  {mark ??
+                    icons.map((icon) => <i className={icon} key={icon} />)}
+                </span>
                 <span>{name}</span>
               </div>
             ))}

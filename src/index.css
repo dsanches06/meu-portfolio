@@ -631,9 +631,65 @@ a:focus-visible {
   border-color: rgb(59 130 246 / 45%);
 }
 
-.skill-item svg {
-  flex: 0 0 auto;
+.skill-icon {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.skill-icon--react {
+  border-color: rgb(97 218 251 / 30%);
+  background: rgb(97 218 251 / 13%);
+  color: #61dafb;
+}
+
+.skill-icon--typescript {
+  border-color: rgb(49 120 198 / 35%);
+  background: rgb(49 120 198 / 17%);
+  color: #3178c6;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.skill-icon--javascript {
+  border-color: rgb(247 223 30 / 35%);
+  background: rgb(247 223 30 / 15%);
+  color: #f7df1e;
+}
+
+.skill-icon--tailwind {
+  border-color: rgb(56 189 248 / 32%);
+  background: rgb(56 189 248 / 15%);
   color: #38bdf8;
+}
+
+.skill-icon--html-css {
+  border-color: rgb(148 163 184 / 25%);
+  background: linear-gradient(135deg, rgb(227 79 38 / 13%), rgb(21 114 182 / 18%));
+  font-size: 11px;
+}
+
+.skill-icon--html-css .fa-html5 {
+  color: #e34f26;
+}
+
+.skill-icon--html-css .fa-css3-alt {
+  color: #1572b6;
+}
+
+.skill-icon--github {
+  border-color: rgb(255 255 255 / 22%);
+  background: rgb(255 255 255 / 10%);
+  color: #f4f4f5;
 }
 
 .projects-section {
