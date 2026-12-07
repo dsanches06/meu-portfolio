@@ -69,7 +69,19 @@ const journeyItems = [
       'Formação de 1.635 horas, incluindo 480 horas de Formação em Contexto de Trabalho.',
       'Classificação final: 18 valores.',
     ],
-    tags: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'Node.js', 'IA Generativa'],
+    tags: [
+      'JavaScript',
+      'TypeScript',
+      'HTML',
+      'CSS',
+      'Acessibilidade',
+      'Bases de Dados',
+      'APIs',
+      'React',
+      'Next.js',
+      'Node.js',
+      'IA Generativa',
+    ],
     Icon: Rocket,
     tone: 'blue',
   },
@@ -84,7 +96,13 @@ const journeyItems = [
       'Participação na reestruturação e estilização da página do IMV.',
       'Estágio de três meses integrado no Programa UPskill.',
     ],
-    tags: ['Liferay No-Code', 'Gestão de conteúdos'],
+    tags: [
+      'Liferay No-Code',
+      'Gestão de conteúdos',
+      'Liferay Frontend Developer',
+      'Liferay Content Manager',
+      'Liferay Practitioner',
+    ],
     Icon: BriefcaseBusiness,
     tone: 'purple',
   },
@@ -190,7 +208,7 @@ export default function JourneyPage() {
                 {tags.length > 0 && (
                   <div
                     className="journey-tags"
-                    aria-label="Tecnologias e áreas"
+                    aria-label="Formações e competências"
                   >
                     {tags.map((tag) => (
                       <span key={tag}>{tag}</span>
