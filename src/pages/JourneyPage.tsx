@@ -66,7 +66,7 @@ const journeyItems = [
     organization: 'Faculdade de Ciências da Universidade de Lisboa',
     location: 'Lisboa, Portugal',
     details: [
-      'Formação de 1.635 horas, incluindo 480 horas de Formação em Contexto de Trabalho.',
+      'Formação de 1.155 horas.',
       'Classificação final: 18 valores.',
     ],
     tags: [
@@ -94,11 +94,10 @@ const journeyItems = [
     details: [
       'Criação e gestão de conteúdos e configuração de páginas na plataforma Liferay No-Code.',
       'Participação na reestruturação e estilização da página do IMV.',
-      'Estágio de três meses integrado no Programa UPskill.',
+      'Formação em Contexto de Trabalho de 480 horas.',
+      'Classificação final: 16,8 valores.',
     ],
     tags: [
-      'Liferay No-Code',
-      'Gestão de conteúdos',
       'Liferay Frontend Developer',
       'Liferay Content Manager',
       'Liferay Practitioner',
