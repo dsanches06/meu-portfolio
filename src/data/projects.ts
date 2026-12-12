@@ -1,5 +1,6 @@
 import clickupBotImage from '../assets/clickup-bot.png'
 import expenseTrackerImage from '../assets/expense-tracker.png'
+import fitPlanImage from '../assets/fitplan.png'
 import gestaoTorneioImage from '../assets/gestao-torneio.png'
 import grhImage from '../assets/grh.png'
 import jogoQuatroImage from '../assets/jogo-quatro.png'
@@ -19,6 +20,15 @@ export type Project = {
 }
 
 export const projects: Project[] = [
+  {
+    title: 'FitPlan AI',
+    description:
+      'Cria avaliações e planos personalizados de treino e alimentação com um questionário em três etapas, resultados em PDF e apoio de IA.',
+    technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'Groq', 'Gemini', 'jsPDF'],
+    image: fitPlanImage,
+    liveUrl: 'https://fit-plan-theta.vercel.app/',
+    githubUrl: 'https://github.com/dsanches06/fit-plan',
+  },
   {
     title: 'TravelWorld',
     description:

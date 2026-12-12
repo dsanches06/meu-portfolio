@@ -13,7 +13,7 @@ import { skills } from '../data/skills'
 const featuredProjects = projects.filter(
   ({ title }) =>
     title === 'TravelWorld' ||
-    title === 'SmartBistro AI' ||
+    title === 'FitPlan AI' ||
     title === 'Interface Netflix',
 )
 
