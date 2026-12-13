@@ -103,7 +103,7 @@ export const projects: Project[] = [
     title: 'Parque Biológico',
     description:
       'Calcula percursos a pé ou de bicicleta, otimizando a distância ou o custo, e permite emitir bilhetes.',
-    technologies: ['Java', 'Grafos', 'Otimização de percursos'],
+    technologies: ['Java', 'JavaFX', 'Grafos', 'Otimização de percursos'],
     image: parqueImage,
     githubUrl: 'https://github.com/dsanches06/ParqueBiologico',
   },
@@ -111,7 +111,7 @@ export const projects: Project[] = [
     title: 'Projeto GRH',
     description:
       'Sistema de avaliação de desempenho com dashboard, gráficos, operações sobre funcionários e ranking.',
-    technologies: ['Java', 'Gestão de Recursos Humanos'],
+    technologies: ['Java', 'JavaFX', 'Gestão de Recursos Humanos'],
     image: grhImage,
     githubUrl: 'https://github.com/dsanches06/ProjetoGRH',
   },
