@@ -1,4 +1,5 @@
 import clickupBotImage from '../assets/clickup-bot.png'
+import clickupImage from '../assets/clickup.png'
 import expenseTrackerImage from '../assets/expense-tracker.png'
 import fitPlanImage from '../assets/fitplan.png'
 import gestaoTorneioImage from '../assets/gestao-torneio.png'
@@ -119,6 +120,7 @@ export const projects: Project[] = [
     description:
       'Plataforma full-stack com API REST para gerir tarefas, utilizadores, projetos, sprints e comentários.',
     technologies: ['TypeScript', 'Node.js', 'Express', 'MySQL', 'REST API'],
+    image: clickupImage,
     githubUrl: 'https://github.com/dsanches06/M5_Mini_Projeto',
   },
 ]
